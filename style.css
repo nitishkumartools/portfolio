@@ -129,6 +129,14 @@ body {
   color: #0369a1;
 }
 
+.hero-role {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+  margin-bottom: 0.75rem;
+}
+
 .hero-desc {
   font-size: 1.15rem;
   color: var(--text-muted);
